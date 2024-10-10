@@ -50,7 +50,7 @@ At this point, we had a path filled with points, but we didn't want to keep all 
 
 ## Part Five: The Movement
 
-With the path and the map ready, all that was left was to navigate. I decided to first make a turn and align myself with the desired direction, and then move in a straight line to the destination. It has a proportional controller so it goes slower when it's near the target. For cells that need to be revisited and are farther away, I used the A* algorithm.
+With the path and the map ready, all that was left was to navigate. I decided to first make a turn and align myself with the desired direction, and then move in a straight line to the destination. It has a proportional controller so it goes slower when it's near the target. For cells that need to be revisited and are farther away, I used the bfs algorithm.
 
 For the normal navigation I separated the w and v speed because when I tried to do it all together I ended up with a robot that moved like this:
 
