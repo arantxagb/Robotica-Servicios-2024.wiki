@@ -96,3 +96,9 @@ Here is a similar video than before in which you can now see a smooth movement (
 In this video I just wanted to show another critical point and how it can get under the table.
 
 [output2.webm](https://github.com/user-attachments/assets/71148b07-c867-4abf-be9c-a50d837c2541)
+
+Here its the video of my last cleaning attempt, the photo of the result was shown before on the photo section.
+
+Warning: If you have any problems with videos not loading, please try refreshing the page. I had that problem a couple of times.
+
+**Thank you all for reading till this point ")**
