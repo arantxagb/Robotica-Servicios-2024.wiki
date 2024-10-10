@@ -26,6 +26,48 @@ This function traverses the map by rows and columns. To simplify access to each 
 
 This approach significantly simplifies the process of determining which cell contains each point on the map.
 
-# Parte tres, BSA
+## Part Three: BSA
 
-El trabajo ahora era coger todas las celdillas y con BSA crear una ruta que no se repitiera innecesariamente. Para ello lo implementamos de la siguiente manera: 
+In this stage, the goal was to use the BSA (Best-First Search Algorithm) to create a route through all the cells, avoiding unnecessary repetitions. We implemented the algorithm as follows:
+
+![image](https://github.com/user-attachments/assets/d9451d54-07d2-4f40-9da4-7add4fb5d88a)
+
+Following these priorities when choosing which direction to move:
+- If the north is free, the robot will move there.
+- If not, it will check the west, and so on.
+
+In this video, you can see how the route is being formed (in one of the attempts, this video ins´t the final route which is at the end of the blog)
+
+[video_1.webm](https://github.com/user-attachments/assets/23b119fa-f3e9-4bac-9a0c-2de9d159412a)
+
+In orange, we can see the return points being stored, in green the path taken by the robot, and in blue are the critical points.
+
+## Part Four: The Path
+
+At this point, we had a path filled with points, but we didn't want to keep all of them, as it was unnecessary for the robot to stop constantly. Therefore, we processed the path and transformed it into a new one that only includes the first and last point of each direction. We do not need the intermediate points since the movement is in a straight line.
+
+## Part Five: The Movement
+
+With the path and the map ready, all that was left was to navigate. I decided to first make a turn and align myself with the desired direction, and then move in a straight line to the destination. For cells that need to be revisited and are farther away, I used the A* algorithm.
+
+# Photos
+
+Here are some photos of how does the map ends and the process it follows:
+
+![Screenshot from 2024-10-09 23-33-09](https://github.com/user-attachments/assets/58d9df99-e94b-40e4-8919-f7880c80a91b)
+
+
+
+# Videos
+
+[Screencast from 10-10-2024 05:54:21 PM.webm](https://github.com/user-attachments/assets/7f2a0698-d73c-4780-90ea-59c6e06e83b1)
+
+[output.webm](https://github.com/user-attachments/assets/e69f0377-2a1a-40c7-8108-a7a86e5e7ec9)
+
+[output.webm](https://github.com/user-attachments/assets/572bad74-03db-43a9-9bc8-4c3849808d04)
+
+[output4.webm](https://github.com/user-attachments/assets/b0d0f1d9-20b7-4a10-99ca-d7df8fafe3f7)
+
+[output5.webm](https://github.com/user-attachments/assets/e3b5e801-3196-4ca7-a619-c72ee7802910)
+
+[output2.webm](https://github.com/user-attachments/assets/71148b07-c867-4abf-be9c-a50d837c2541)
