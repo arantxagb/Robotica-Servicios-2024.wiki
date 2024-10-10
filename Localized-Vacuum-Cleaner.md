@@ -77,9 +77,15 @@ Here are some videos of how the route is created, how does the robot clean the r
 
 [Screencast from 10-10-2024 05:54:21 PM.webm](https://github.com/user-attachments/assets/f7066fc7-07c6-485d-bb60-71eef605e572)
 
+In this video you can see the final route being created.
+
 [output.webm](https://github.com/user-attachments/assets/e69f0377-2a1a-40c7-8108-a7a86e5e7ec9)
 
+Here is a video of how did the robot move before we shortened the path. You can see that it stops every meter more or less.
+
 [output.webm](https://github.com/user-attachments/assets/572bad74-03db-43a9-9bc8-4c3849808d04)
+
+Here is another video from before we shortened the path. You can also see how it exists a critical point.
 
 [output4.webm](https://github.com/user-attachments/assets/b0d0f1d9-20b7-4a10-99ca-d7df8fafe3f7)
 
