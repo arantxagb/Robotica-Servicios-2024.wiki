@@ -85,10 +85,14 @@ Here is a video of how did the robot move before we shortened the path. You can 
 
 [output.webm](https://github.com/user-attachments/assets/572bad74-03db-43a9-9bc8-4c3849808d04)
 
-Here is another video from before we shortened the path. You can also see how it exists a critical point.
+Here is another video from before we shortened the path. You can also see how it gets out a critical point.
 
 [output4.webm](https://github.com/user-attachments/assets/b0d0f1d9-20b7-4a10-99ca-d7df8fafe3f7)
 
+Here is a similar video than before in which you can now see a smooth movement (fast because the video it's accelerated) You can see that it doesn't bump into the walls.
+
 [output5.webm](https://github.com/user-attachments/assets/e3b5e801-3196-4ca7-a619-c72ee7802910)
+
+In this video I just wanted to show another critical point and how it can get under the table.
 
 [output2.webm](https://github.com/user-attachments/assets/71148b07-c867-4abf-be9c-a50d837c2541)
