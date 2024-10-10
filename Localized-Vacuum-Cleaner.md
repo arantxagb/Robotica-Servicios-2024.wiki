@@ -60,7 +60,8 @@ Here are some photos of how does the map ends and the process it follows:
 
 # Videos
 
-[Screencast from 10-10-2024 05:54:21 PM.webm](https://github.com/user-attachments/assets/7f2a0698-d73c-4780-90ea-59c6e06e83b1)
+
+[Screencast from 10-10-2024 05:54:21 PM.webm](https://github.com/user-attachments/assets/f7066fc7-07c6-485d-bb60-71eef605e572)
 
 [output.webm](https://github.com/user-attachments/assets/e69f0377-2a1a-40c7-8108-a7a86e5e7ec9)
 
