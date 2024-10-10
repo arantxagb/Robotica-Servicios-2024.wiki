@@ -54,12 +54,15 @@ With the path and the map ready, all that was left was to navigate. I decided to
 
 Here are some photos of how does the map ends and the process it follows:
 
+![Screenshot from 2024-10-09 18-25-48](https://github.com/user-attachments/assets/b1e3aa57-ae55-4d01-b093-0c5ec28de866)
+![Screenshot from 2024-10-09 18-36-54](https://github.com/user-attachments/assets/47141f9c-dea1-451c-b274-b42329ba84d7)
+![Screenshot from 2024-10-09 18-57-16](https://github.com/user-attachments/assets/c4e97019-6881-44d1-83d6-ed55e24ae306)
 ![Screenshot from 2024-10-09 23-33-09](https://github.com/user-attachments/assets/58d9df99-e94b-40e4-8919-f7880c80a91b)
-
-
+![Screenshot from 2024-10-10 17-31-21](https://github.com/user-attachments/assets/154dff12-2810-469a-b61d-3261059c4236)
 
 # Videos
 
+Here are some videos of how the route is created, how does the robot clean the room, how does it navigate through the house...
 
 [Screencast from 10-10-2024 05:54:21 PM.webm](https://github.com/user-attachments/assets/f7066fc7-07c6-485d-bb60-71eef605e572)
 
