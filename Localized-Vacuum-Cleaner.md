@@ -24,19 +24,21 @@ This function traverses the map by rows and columns. To simplify access to each 
 
 ![image](https://github.com/user-attachments/assets/edbd5d48-00bc-4ce6-b85e-0e6da577ba66)
 
-This approach significantly simplifies the process of determining which cell contains each point on the map.
+This approach significantly simplifies the process of determining which cell contains each point on the map. With this, I can calculate the middle of each cell to create the path and I can know at every moment in which cell is my robot. I also simplified this with this two functions:
+
+![image](https://github.com/user-attachments/assets/23a84bfb-8857-4abb-a5c8-3e3dc8bf8fae)
 
 ## Part Three: BSA
 
-In this stage, the goal was to use the BSA (Best-First Search Algorithm) to create a route through all the cells, avoiding unnecessary repetitions. We implemented the algorithm as follows:
+In this stage, the goal was to use BSA to create a route through all the cells, avoiding unnecessary repetitions. I used a version in which you follow the directions depending on the priority. I implemented this priority:
 
 ![image](https://github.com/user-attachments/assets/d9451d54-07d2-4f40-9da4-7add4fb5d88a)
 
-Following these priorities when choosing which direction to move:
+Which means following this:
 - If the north is free, the robot will move there.
 - If not, it will check the west, and so on.
 
-In this video, you can see how the route is being formed (in one of the attempts, this video ins´t the final route which is at the end of the blog)
+In this video, you can see how the route is being formed (this is one of the attempts, this video ins´t the final route, which is at the end of the blog)
 
 [video_1.webm](https://github.com/user-attachments/assets/23b119fa-f3e9-4bac-9a0c-2de9d159412a)
 
@@ -44,7 +46,7 @@ In orange, we can see the return points being stored, in green the path taken by
 
 ## Part Four: The Path
 
-At this point, we had a path filled with points, but we didn't want to keep all of them, as it was unnecessary for the robot to stop constantly. Therefore, we processed the path and transformed it into a new one that only includes the first and last point of each direction. We do not need the intermediate points since the movement is in a straight line.
+At this point, we had a path filled with points, but we didn't want to keep all of them, as it was unnecessary for the robot to stop constantly. Therefore, we processed the path and transformed it into a new one that only includes the first and last point of each direction. We do not need the intermediate points since the movement is in a straight line. In the videos you will se that the robot moves faster as the next point is further.
 
 ## Part Five: The Movement
 
@@ -71,7 +73,7 @@ Here are some photos of how does the map ends and the process it follows:
 
 # Videos
 
-Here are some videos of how the route is created, how does the robot clean the room, how does it navigate through the house...
+Here are some videos of how the route is created, how does the robot clean the room and how does it navigate through the house.
 
 [Screencast from 10-10-2024 05:54:21 PM.webm](https://github.com/user-attachments/assets/f7066fc7-07c6-485d-bb60-71eef605e572)
 
