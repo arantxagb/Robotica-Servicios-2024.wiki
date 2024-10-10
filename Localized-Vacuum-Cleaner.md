@@ -50,6 +50,12 @@ At this point, we had a path filled with points, but we didn't want to keep all 
 
 With the path and the map ready, all that was left was to navigate. I decided to first make a turn and align myself with the desired direction, and then move in a straight line to the destination. It has a proportional controller so it goes slower when it's near the target. For cells that need to be revisited and are farther away, I used the A* algorithm.
 
+For the normal navigation I separated the w and v speed because when I tried to do it all together I ended up with a robot that moved like this:
+![Screenshot from 2024-10-08 17-38-39](https://github.com/user-attachments/assets/27755f9e-e031-4f0c-b9ab-c15b8498e976)
+or like this:
+![Screenshot from 2024-10-08 17-33-47](https://github.com/user-attachments/assets/8800a4b6-6fce-471d-b691-c783667d0b4f)
+
+
 # Photos
 
 Here are some photos of how does the map ends and the process it follows:
