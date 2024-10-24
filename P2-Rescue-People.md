@@ -22,7 +22,7 @@ Para gestionar las acciones del dron de manera ordenada y predecible, implement�
 - `rescuer.STATE = "GOING_TO_PEOPLE"`: El dron se dirige a la última ubicación conocida de las personas.
 - `rescuer.STATE = "CREATING_PATH"`: Se genera la trayectoria que el dron seguirá para buscar a las personas.
 - `rescuer.STATE = "SEARCHING"`: El dron está buscando caras dentro de la zona designada.
-- `rescuer.STATE = "COMING_BACK"`: El dron vuelve a la base o a un punto seguro.
+- `rescuer.STATE = "COMING_BACK"`: El dron vuelve a la base.
 - `rescuer.STATE = "LANDING"`: El dron comienza el proceso de aterrizaje.
 - `rescuer.STATE = "LANDED"`: El dron ha aterrizado y no realiza más acciones.
 
@@ -44,6 +44,10 @@ Para la detección de caras, utilizamos Haar Cascades, una técnica de detecció
 
 Aún así, para evitar detectar la misma cara dos veces, implementé dos mecanismos de seguridad. Primero, cada vez que se detecta una cara, el dron verifica que no haya otra cara ya guardada dentro de un radio específico, lo que asegura que las detecciones estén suficientemente separadas entre sí. Además, añadí un temporizador que obliga al sistema a esperar 2 segundos antes de permitir que el dron guarde una nueva detección, en caso de que una cara ya registrada vuelva a aparecer.
 
+En el siguiente video podemos ver como detecta las caras. Se puede ver como a veces falla, pero a la segunda pasada siempre las detecta:
+
+[video_caras.webm](https://github.com/user-attachments/assets/19c0e5d3-6de7-4a0e-8a19-520bb00f2225)
+
 ## Movimiento del Dron
 
 Una vez que se ha creado el path de búsqueda, el dron sigue los puntos del recorrido ya definido. Durante todo este proceso, se monitorean constantemente la cámara y el nivel de batería. De esta forma, si se detecta una cara o el nivel de batería es bajo, el dron puede reaccionar de inmediato, ya sea para registrar la detección o para regresar a la base de manera segura.
@@ -61,3 +65,11 @@ Para imprimir las direcciones de las personas detectadas, creé una fórmula sen
 Esta fórmula convierte las direcciones a coordenadas UTM, lo que luego nos permite utilizar la librería de UTM para obtener las coordenadas de latitud y longitud exactas de las personas detectadas:
 
 ![image](https://github.com/user-attachments/assets/30d5b1fd-1386-46b2-99e3-2aa882f26ab4)
+
+# Direcciones finales de las personas
+
+![Screenshot from 2024-10-24 17-27-42](https://github.com/user-attachments/assets/289f1e35-13de-4254-8d84-e8ad62a23192)
+
+¡Muchas gracias por leer hasta aquí! ;D
+
+
