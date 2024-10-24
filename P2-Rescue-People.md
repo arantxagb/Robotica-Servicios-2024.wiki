@@ -28,6 +28,12 @@ Para gestionar las acciones del dron de manera ordenada y predecible, implement�
 
 Inicialmente, tuve un problema porque combiné los estados de `SEARCHING` y `CREATING_PATH`, lo que hacía que el dron generara una nueva ruta en cada movimiento y solo se desplazara en línea recta. Separar estos dos estados resolvió este inconveniente. El estado final, `LANDED`, no realiza ninguna acción, pero es necesario para finalizar el bucle de operaciones del dron de manera adecuada.
 
+## Ida al objetivo
+
+Aquí solo tenemos que pedirle al dron que despegue a la altura que hemos decidido que es segura y mandarle la dirección de los metros que hemos calculado que debemos movernos hasta las personas. Lo podemos ver en el siguiente video:
+
+[video1_p2_cortado.webm](https://github.com/user-attachments/assets/38786bc9-95e3-4041-88a1-a20ae4b31440)
+
 ## Creación del Path
 
 Para crear la trayectoria que sigue el dron durante la búsqueda, implementé un patrón de espirales cuadradas. Este enfoque permite cubrir el área de manera sistemática, asegurando que el dron pase por cada sector de la zona de búsqueda. Dado que lo importante es detectar a todas las personas, preferí hacer espirales pequeñas, lo que aumenta la probabilidad de que el dron pase por una misma persona más de una vez en caso de que no la detecte en el primer intento.
@@ -41,6 +47,10 @@ Aún así, para evitar detectar la misma cara dos veces, implementé dos mecanis
 ## Movimiento del Dron
 
 Una vez que se ha creado el path de búsqueda, el dron sigue los puntos del recorrido ya definido. Durante todo este proceso, se monitorean constantemente la cámara y el nivel de batería. De esta forma, si se detecta una cara o el nivel de batería es bajo, el dron puede reaccionar de inmediato, ya sea para registrar la detección o para regresar a la base de manera segura.
+
+Aquí podemos ver bien las espirales cuadradas que hace el dron:
+
+[video3_p2_bueno.webm](https://github.com/user-attachments/assets/208793db-791d-413c-9561-977b040d1fc9)
 
 ## Impresión de Direcciones
 
