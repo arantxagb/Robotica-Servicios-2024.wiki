@@ -66,6 +66,12 @@ Esta fórmula convierte las direcciones a coordenadas UTM, lo que luego nos perm
 
 ![image](https://github.com/user-attachments/assets/30d5b1fd-1386-46b2-99e3-2aa882f26ab4)
 
+## Aterrizaje
+
+Aquí podemos ver un video del aterrizaje tras acabársele la batería al dron:
+
+[aterrizaje.webm](https://github.com/user-attachments/assets/6498accf-6868-4ee5-83d0-78f9a5a6cd3e)
+
 # Direcciones finales de las personas
 
 ![Screenshot from 2024-10-24 17-27-42](https://github.com/user-attachments/assets/289f1e35-13de-4254-8d84-e8ad62a23192)
