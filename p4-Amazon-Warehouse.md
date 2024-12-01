@@ -51,6 +51,26 @@ Este controlador proporciona un comportamiento predecible y controlado, crucial 
 
 ---
 
+## Máquina de Estados: Orquestando el Proceso Completo
+
+Para integrar y coordinar todos los pasos de este proyecto, diseñamos una **máquina de estados** que encapsula de manera clara y estructurada todo el flujo de trabajo del robot. Esta arquitectura permite gestionar las distintas etapas del recorrido hacia la estantería y el retorno al punto inicial de manera eficiente y modular.
+
+![image](https://github.com/user-attachments/assets/44032000-7aab-4dfa-a0ff-c96db8478f0f)
+
+### Diseño de la Máquina de Estados
+
+La máquina de estados consta de varios estados principales, cada uno representando una fase específica del proceso:
+
+1. **Innit**: El robot comienza en su posición inicial, preparado para recibir instrucciones.
+2. **Planning**: Utilizando OMPL, se calcula el camino óptimo desde el punto inicial hasta la estantería seleccionada.
+3. **To the point**: El robot ejecuta el plan generado, avanzando hacia la estantería mientras verifica constantemente su posición y evitando obstáculos.
+4. **Turn and lift**: Una vez alcanzada la estantería, el robot activa su mecanismo de carga para recogerla. Durante esta etapa, el mapa se actualiza para reflejar el nuevo estado (eliminando la estantería como obstáculo).
+5. **Plan to home**: Se genera un nuevo plan desde la posición actual del robot hasta el punto inicial.
+6. **Move to home**: El robot sigue el camino planeado, asegurándose de que la estantería permanece estable durante el trayecto.
+7. **Putdown**: Al llegar al punto inicial, el robot deposita la estantería y termina el programa.
+
+---
+
 ## Problemas encontrados
 
 1. **Cálculo de la ruta**:
