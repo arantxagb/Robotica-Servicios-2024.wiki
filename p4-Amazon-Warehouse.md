@@ -54,4 +54,29 @@ Este controlador proporciona un comportamiento predecible y controlado, crucial 
 ## Problemas encontrados
 
 1. **Cálculo de la ruta**:
-    - El planificador que utilizamos no siempre encuentra una ruta válida, y pasado un tiempo si no la ha encontrado devuelve la que estuviera probando en ese momento. Por lo tanto, ha sido necesario comprobar que la ruta que devuelve el planificador acaba en nuestro objetivo para darla por válida.
+    - El planificador que utilizamos no siempre encuentra una ruta válida, y pasado un tiempo si no la ha encontrado devuelve la que estuviera probando en ese momento. Por lo tanto, ha sido necesario comprobar que la ruta que devuelve el planificador acaba en nuestro objetivo para darla por buena.
+
+2. **Precisión a la hora de elegir el tamaño del robot**:
+    - Tuve que decir que el robot era un poco más grande de lo que realmente era porque sino ajustaba mucho creando las rutas y tenía fallos como el del siguiente video:
+
+[error_1_short.webm](https://github.com/user-attachments/assets/03887ac0-3407-46f2-b833-4a3cd5525d8b)
+
+---
+
+## Videos demostración
+
+### Shelve 1
+[shelve_1_short.webm](https://github.com/user-attachments/assets/42d115f2-e4d3-4376-87f2-5db816c520de)
+
+### Shelve 3
+[shelve_3_short.webm](https://github.com/user-attachments/assets/d9ce7394-6307-4b8a-9fa4-4d5174e7e5fb)
+
+### Shelve 4
+[shelve_4_short.webm](https://github.com/user-attachments/assets/5c0a13d2-01eb-4d74-9a2f-91513aba9168)
+
+### Shelve 5
+[shelve_5_short.webm](https://github.com/user-attachments/assets/11677945-e6fb-46f5-a043-c739ad3573d2)
+
+### Shelve 6
+[shelve_6.webm](https://github.com/user-attachments/assets/a2344700-c8d9-4e28-ad97-338cbd3daf34)
+
