@@ -51,7 +51,7 @@ Este controlador proporciona un comportamiento predecible y controlado, crucial 
 
 ---
 
-Problemas encontrados
+## Problemas encontrados
 
 1. ***Cálculo de la ruta***:
     - El planificador que utilizamos no siempre encuentra una ruta válida, y pasado un tiempo si no la ha encontrado devuelve la que estuviera probando en ese momento. Por lo tanto, ha sido necesario comprobar que la ruta que devuelve el planificador acaba en nuestro objetivo para darla por válida.
