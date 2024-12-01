@@ -16,7 +16,7 @@ Afortunadamente, aprovechamos el trabajo de una práctica anterior donde desarro
 
 ### Open Motion Planning Library (OMPL)
 
-Para la planificación de las trayectorias, hemos utilizado la poderosa [Open Motion Planning Library (OMPL)](https://ompl.kavrakilab.org/), una herramienta versátil que nos permitió generar caminos eficientes desde el punto de inicio hasta las estanterías. OMPL se adaptó perfectamente a nuestras necesidades, ya que maneja múltiples algoritmos de planificación y validación de estados.
+Para la planificación de las trayectorias, hemos utilizado la [Open Motion Planning Library (OMPL)](https://ompl.kavrakilab.org/), una herramienta versátil que nos permitió generar caminos eficientes desde el punto de inicio hasta las estanterías. OMPL se adaptó perfectamente a nuestras necesidades, ya que maneja múltiples algoritmos de planificación y validación de estados. Nosotros decidimos utilizar el planificador RRTstar.
 
 ### Fase 1: Simplificación Inicial
 
@@ -50,3 +50,8 @@ Diseñamos un controlador sencillo pero eficiente para la ejecución del movimie
 Este controlador proporciona un comportamiento predecible y controlado, crucial para garantizar que el robot llegue a sus objetivos de forma segura y eficiente.
 
 ---
+
+Problemas encontrados
+
+1. ***Cálculo de la ruta***:
+    - El planificador que utilizamos no siempre encuentra una ruta válida, y pasado un tiempo si no la ha encontrado devuelve la que estuviera probando en ese momento. Por lo tanto, ha sido necesario comprobar que la ruta que devuelve el planificador acaba en nuestro objetivo para darla por válida.
