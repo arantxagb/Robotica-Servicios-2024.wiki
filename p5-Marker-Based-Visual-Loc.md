@@ -38,7 +38,7 @@ El robot visualiza los marcadores y su pose estimada en una interfaz gráfica en
 
 ## Observaciones
 
-Como se verá ahora en los vídeos, cuanto mas lejos ve nuestro robot, peor funciona nuestro código a la hora de determinar la pose, estoy tiene mucha lógica pues como vimos en clase, a partir de los 4 metros de distancia este sistema tiende a empeorar mucho su rendimiento.
+Como se verá ahora en los vídeos, cuanto mas lejos ve nuestro robot el marcador, peor funciona nuestro código a la hora de determinar la pose. Esto tiene mucha lógica pues como vimos en clase, a partir de los 4 metros de distancia este sistema tiende a empeorar mucho su rendimiento.
 
 ## Videos demostrativos
 
